@@ -17,7 +17,6 @@ My non-scientific interests include gym and running. During high school, I also 
 * **Analysis of Dirichlet Energies as Over-smoothing Measures**
     Bison, A., Sperduti, A. (2025). *arXiv preprint arXiv:2512.09890*.
     <a href="https://arxiv.org/abs/2512.09890" target="_blank" style="text-decoration:none; background-color:#B31B1B; color:white; padding: 3px 8px; border-radius: 5px; font-size: 12px; margin-right: 5px;">arXiv</a>
-    <span style="font-size: 12px; color: #B31B1B; font-weight: bold; margin-left: 5px;">Preprint</span>
 
 * **A Spectral Interpretation of Redundancy in a Graph Reservoir**
     Bison, A., Sperduti, A. (2026). In: Senn, W., et al. *Artificial Neural Networks and Machine Learning – ICANN 2025*. LNCS, vol 16072. Springer.
