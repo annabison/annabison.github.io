@@ -14,18 +14,18 @@ My non-scientific interests include gym and running. During high school, I also 
 
 ## Publications
 
-* **On the Rank Properties of the Renormalization Trick in GCNs**
-    Bison, A., Sperduti, A. (2026). In: *ESANN 2026 proceedings, European Symposium on Artificial Neural Networks, Computational Intelligence and Machine Learning*. i6doc.com publ.
+* **On the Rank Properties of the Renormalization Trick in GCNs**<br>
+    Bison, A., Sperduti, A. (2026). In: *ESANN 2026 proceedings, European Symposium on Artificial Neural Networks, Computational Intelligence and Machine Learning*. i6doc.com publ.<br>
     <a href="https://doi.org/10.14428/esann/2026.ES2026-233" target="_blank" style="text-decoration:none; background-color:#2E6E9E; color:white; padding: 3px 8px; border-radius: 5px; font-size: 12px; margin-right: 5px;">Proceedings</a>
 
-* **Analysis of Dirichlet Energies as Over-smoothing Measures**
-    Bison, A., Sperduti, A. (2025). *arXiv preprint arXiv:2512.09890*.
+* **Analysis of Dirichlet Energies as Over-smoothing Measures**<br>
+    Bison, A., Sperduti, A. (2025). *arXiv preprint arXiv:2512.09890*.<br>
     <a href="https://arxiv.org/abs/2512.09890" target="_blank" style="text-decoration:none; background-color:#B31B1B; color:white; padding: 3px 8px; border-radius: 5px; font-size: 12px; margin-right: 5px;">arXiv</a>
     <a href="https://www.alphaxiv.org/abs/2512.09890" target="_blank" style="text-decoration:none; background-color:#7A4B9A; color:white; padding: 3px 8px; border-radius: 5px; font-size: 12px; margin-right: 5px;">alphaXiv</a>
-    <a href="https://github.com/DEEP-GRAPH-PRIN2022/dirichlet-oversmoothing-measures" target="_blank" style="text-decoration:none; background-color:#333333; color:white; padding: 3px 8px; border-radius: 5px; font-size: 12px; margin-right: 5px;">Code</a>
+    <a href="https://github.com/DEEP-GRAPH-PRIN2022/dirichlet-oversmoothing-measures" target="_blank" style="text-decoration:none; background-color:#6B7280; color:white; padding: 3px 8px; border-radius: 5px; font-size: 12px; margin-right: 5px;">Code</a>
 
-* **A Spectral Interpretation of Redundancy in a Graph Reservoir**
-    Bison, A., Sperduti, A. (2025). In: Senn, W., et al. *Artificial Neural Networks and Machine Learning – ICANN 2025*. LNCS, vol 16072. Springer.
+* **A Spectral Interpretation of Redundancy in a Graph Reservoir**<br>
+    Bison, A., Sperduti, A. (2025). In: Senn, W., et al. *Artificial Neural Networks and Machine Learning – ICANN 2025*. LNCS, vol 16072. Springer.<br>
     <a href="https://arxiv.org/abs/2507.12963" target="_blank" style="text-decoration:none; background-color:#B31B1B; color:white; padding: 3px 8px; border-radius: 5px; font-size: 12px; margin-right: 5px;">arXiv</a>
     <a href="https://www.alphaxiv.org/abs/2507.12963" target="_blank" style="text-decoration:none; background-color:#7A4B9A; color:white; padding: 3px 8px; border-radius: 5px; font-size: 12px; margin-right: 5px;">alphaXiv</a>
     <a href="https://doi.org/10.1007/978-3-032-04552-2_19" target="_blank" style="text-decoration:none; background-color:#2E6E9E; color:white; padding: 3px 8px; border-radius: 5px; font-size: 12px; margin-right: 5px;">Proceedings</a>
