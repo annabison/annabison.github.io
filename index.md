@@ -8,7 +8,7 @@ I’m Anna Bison, a PhD student in Deep Learning at the [Department of Mathemati
 
 I hold a MSc in Computer Science and a BSc in Physics, both from the University of Padua. I enjoy using mathematics to analyze anything.
 
-So far, I have studied over-smoothing in GNNs. In particular, I study when the Dirichlet energy is misleading as an over-smoothing measure, for example when the Laplacian inducing it has a different kernel from the Laplacian driving the diffusion. More broadly, I am interested in geometric deep learning.
+So far, I have studied over-smoothing in GNNs. In particular, I showed that the Dirichlet energy can be misleading as an over-smoothing measure when the Laplacian inducing it has a different kernel from the Laplacian driving the diffusion. More broadly, I am interested in geometric deep learning.
 
 My non-scientific interests include gym and running. During high school, I also dedicated three intense years to [playing piano](https://www.youtube.com/watch?v=EzEqQUG-qkw).
 
@@ -29,8 +29,3 @@ My non-scientific interests include gym and running. During high school, I also 
     <a href="https://arxiv.org/abs/2507.12963" target="_blank" style="text-decoration:none; background-color:#B31B1B; color:white; padding: 3px 8px; border-radius: 5px; font-size: 12px; margin-right: 5px;">arXiv</a>
     <a href="https://www.alphaxiv.org/abs/2507.12963" target="_blank" style="text-decoration:none; background-color:#7A4B9A; color:white; padding: 3px 8px; border-radius: 5px; font-size: 12px; margin-right: 5px;">alphaXiv</a>
     <a href="https://doi.org/10.1007/978-3-032-04552-2_19" target="_blank" style="text-decoration:none; background-color:#2E6E9E; color:white; padding: 3px 8px; border-radius: 5px; font-size: 12px; margin-right: 5px;">Proceedings</a>
-
-<br>
-
-![Mug_and_Torus_morph](https://upload.wikimedia.org/wikipedia/commons/2/26/Mug_and_Torus_morph.gif)  
-_Homeomorphism between mug and donut._
