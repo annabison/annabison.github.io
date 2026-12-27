@@ -1,11 +1,23 @@
 title: Anna Bison 🇮🇹
-description:  Computer Physicist
-tagline: PhD student in Deep Learning
-theme: jekyll-theme-minimal
-social_links:
-  - name: linkedin
-    url: https://www.linkedin.com/in/annabison
-  - name: email
-    url: mailto:anna.bison@pm.me
-  - name: scholar
-    url: https://scholar.google.com/citations?hl=it&user=0H4TfEcAAAAJ
+position: PhD Student in Deep Learning
+affiliation: University of Padua
+affiliation_link: https://www.math.unipd.it
+email: anna.bison@pm.me
+
+description: PhD student in Deep Learning, working on Graph Neural Networks
+keywords: Anna Bison, graph neural networks, over-smoothing, geometric deep learning
+canonical: https://annabison.github.io/
+
+google_scholar: https://scholar.google.com/citations?hl=it&user=0H4TfEcAAAAJ
+github_link: https://github.com/annabison
+linkedin: https://www.linkedin.com/in/annabison
+
+auto_dark_mode: true
+enable_footnote: true
+font: "Serif"
+
+remote_theme: yaoyao-liu/minimal-light
+
+exclude:
+  - README.md
+  - LICENSE
