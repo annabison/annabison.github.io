@@ -1,8 +1,14 @@
+---
+title: Anna Bison 🇮🇹
+description: PhD student in Deep Learning, working on Graph Neural Networks
+---
 ### Hey there! 👋
 
 I’m Anna Bison, a PhD student in Deep Learning at the [Department of Mathematics](https://www.math.unipd.it), University of Padua, working on Graph Neural Networks under the supervision of Prof. Alessandro Sperduti.  
 
 I hold a MSc in Computer Science and a BSc in Physics, both from the University of Padua. I enjoy using mathematics to analyze anything.
+
+So far, I have studied over-smoothing in GNNs. In particular, I study when the Dirichlet energy is misleading as an over-smoothing measure, for example when the Laplacian inducing it has a different kernel from the Laplacian driving the diffusion. More broadly, I am interested in geometric deep learning.
 
 My non-scientific interests include gym and running. During high school, I also dedicated three intense years to [playing piano](https://www.youtube.com/watch?v=EzEqQUG-qkw).
 
